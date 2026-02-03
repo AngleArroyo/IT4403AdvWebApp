@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SP26 IT4404 Hub</title>
+    <link rel="stylesheet" href="Lab1Style.css">
+</head>
+<body id="mbg">
+    <header id="header_bg"> 
+        <section id="scroll_container">
+        <div class = "scroll_flash">
+        Disclaimer: This site is a personal student website and intended as a digital showcase/hub of projects, labs, exercises, and such that I made for IT4404 
+        </div>   
+        </section>
+
+        <section id="header_h2">
+        <h2>Luis Angel Arroyo</h2>
+        </section>
+
+        <section id="header_h4">
+        <h4>IT Student @ Kennesaw State University</h4>
+        </section>
+    
+
+        <nav id="tabs">
+            <button id="mb" onclick="location.href='home.html'">Home</button>
+            <button id="mb" onclick="location.href='about.html'">Excercises</button>       <!-- this code simply creates the buttons and has location refs to the other page to load them "on click", see the CSS file for how i styled it-->
+            <button id="mb" onclick="location.href='contact.html'">Lab Work</button>
+            <button id="mb" onclick="location.href='contact.html'">Projects and Assignments</button>
+            <!--<h3 id="main"><a href="main.html">Click me to go back to main</a></h3> this was my orginal code when i made the tabs, however, i changed it because it would just make text with a hyperlink to the page... i wanted responsive tabs so i changed it to buttons-->
+        </nav>
+    </header>
+
+    <main>
+        <section id="mbs4">
+            <h4 id="mh4">About this website</h4>
+            <p id="mh4t">Brief description of the purpose of this website - being for IT 4404 assignments</p>
+        </section>
+
+        <section id="mbs4">
+            <h4 id="mh4">Course Information</h4>
+            <p id="mh4t">Brief description of the  IT 4404 course - a KSU course on the “advanced topics on web and mobile applications”</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CCSE Department of IT KSU site</p><!--try to add like a small ksu image here next to link-->
+    </footer>
+
+</body>
+</html>
